@@ -19,9 +19,22 @@ All images below were taken by us in the lab setting.
 ## Assembly Procedures
 ### Part One
 1. Using resistors equal to 1 kOhm, 2.2 kOhm, and 5 kOhm construct a circuit so all are in series. Use the DC Power Supply to 10V to the circut. Assembly should look similar to the image below.
-![](https://drive.google.com/file/d/1DvIX_xN03YByfYUcvw8ICq9ZlcV8LlVg/view?usp=sharing)
-2. Using PartSim, construct the circuit built above to the exact specifications. Circuit should look similar to the image below. 
+
+
+2. Using PartSim, construct the circuit built above to the exact same specifications. Circuit should look similar to the image below. 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part1.PNG?raw=true)
+
+### Part Two 
+1. Using resistors equal to 4.7 kOhm, 220 Ohm, 6.8 kOhm, 2.2 kOhm, 10 kOhm, 470 Ohm, 3.3 kOhm, and 1 kOhm assemble the circuit to the specifications below. Your circuit board should look similar to the image below.
+
+2. Using PartSim, construct the circuit built above to the exact same specifications. Circuit should look similar to the image below. 
+
+### Part Three
+
+### Part Four
+1. Login to TinkerCAD Circuit and begin a simulation
+2. Use the 'Components' dropdown menu to select 'Starters' then 'Arduino'. Finally, select 'Blink' (click 'Blink' once and wait for it to load in your page, it takes a few seconds.)
+3. Complete the circuit, then run the starter analog Input. Your simulation should look similar to the image below.
 
 ## Test Equipment
 * Fluke Multimeter
