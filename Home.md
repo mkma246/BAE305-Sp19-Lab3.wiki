@@ -21,6 +21,7 @@ All images below were taken by us in the lab setting.
 1. Using resistors equal to 1 kOhm, 2.2 kOhm, and 5 kOhm construct a circuit so all are in series. Use the DC Power Supply to 10V to the circut. Assembly should look similar to the image below.
 
 2. Using PartSim, construct the circuit built above to the exact specifications. Circuit should look similar to the image below. 
+![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part1.PNG?raw=true)
 
 ## Test Equipment
 * Fluke Multimeter
