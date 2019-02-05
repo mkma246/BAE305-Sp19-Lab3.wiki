@@ -15,6 +15,8 @@ The outcomes of this lab were varied; parts one and two generating various volta
 * Wires
 
 ## Assembly Procedures
+# Step One
+
 ## Test Equipment
 * Fluke Multimeter
 * PartSim
