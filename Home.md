@@ -25,7 +25,7 @@ All images below were taken by us in the lab setting.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part1.PNG?raw=true)
 
 ### Part Two 
-1. Using resistors equal to 4.7 kOhm, 220 Ohm, 6.8 kOhm, 2.2 kOhm, 10 kOhm, 470 Ohm, 3.3 kOhm, and 1 kOhm assemble the circuit to the specifications below. Your circuit board should look similar to the image below.
+1. Using resistors equal to 4.7 kOhm, 220 Ohm, 6.8 kOhm, 2.2 kOhm, 10 kOhm, 470 Ohm, 3.3 kOhm, and 1 kOhm assemble the circuit to the specifications given. Your power source should be set to 20 V. Your circuit board should look similar to the image below.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Part%202.jpeg?raw=true)
 2. Using PartSim, construct the circuit built above to the exact same specifications. Circuit should look similar to the image below. 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part2.PNG?raw=true)
@@ -36,7 +36,6 @@ All images below were taken by us in the lab setting.
 2. Use the 'Components' dropdown menu to select 'Starters' then 'Arduino'. Finally, select 'Blink' (click 'Blink' once and wait for it to load in your page, it takes a few seconds.)
 3. Complete the circuit, then run the starter analog Input. Your simulation should look similar to the image below.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Part%204.jpg?raw=true)
-4. Show the TA your Arduino Blink functions properly.
 
 ## Test Equipment
 * Fluke Multimeter
@@ -44,6 +43,24 @@ All images below were taken by us in the lab setting.
 * TinkerCAD Circuits
 
 ## Test Procedures
+**For every step below involving a Fluke DMM you should ensure the Fluke DMM is on the correct settings before taking your measurements. Consult the TA if you're unsure of the correct setting**
+
+### Part One
+1. Turn on the power source.
+2. Measure the current by breaking the circuit at any point and touching the two tips of the Fluke DMM to either side of the break. Record your results.
+3. Reconnect the circuit. Measure the voltage across each resistor by touching the two tips of the Fluke DMM to either side of the resistor in question. Record your results. 
+4. Run your PartSim simulation to generate a circuit and voltages at each node. To get the voltage across each resistor, take the difference of voltages on either side of each resistor in your schematic. Record your results. 
+ 
+### Part Two
+1. Turn on the power source.
+2. Measure the current in each branch by breaking the circuit between resistors and touching the two tips of the Fluke DMM to either side of the break. Record your results.
+3. Reconnect the circuit. Measure the voltage across each resistor by touching the two tips of the Fluke DMM to either side of the resistor in question. Record your results. 
+4. Run your PartSim simulation to generate a circuit and voltages at each node. To get the voltage across each resistor and the current through each loop, you might have to do some subtraction. Record your results. 
+
+### Part Three
+
+### Part Four
+1. Show your functioning Arduino Blink to the TA to confirm you've constructed it correctly.
 
 ## Test Results
 ### Part One
@@ -53,6 +70,19 @@ All images below were taken by us in the lab setting.
 ### Part Three
 
 ### Part Four
+1. _Approval from TA_
 
+## Discussion Questions
+1. The image below is the math used to find the currents through each loop
 
-## Discussions
+2. The following branches have the same voltages:
+
+3. Some branches have different voltages because
+
+4. When the sensor reads 3.63V, R1 is equal to 
+
+5. When the sensor reads 0.345V, R2 is equal to 
+
+6. When the sensor reads 1.09V, R3 is equal to 
+
+7. When the maximum current is 0.4 mA, the sensor . The actual maximum current for this circuit is .
