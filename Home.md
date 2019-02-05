@@ -35,6 +35,8 @@ All images below were taken by us in the lab setting.
 1. Login to TinkerCAD Circuit and begin a simulation
 2. Use the 'Components' dropdown menu to select 'Starters' then 'Arduino'. Finally, select 'Blink' (click 'Blink' once and wait for it to load in your page, it takes a few seconds.)
 3. Complete the circuit, then run the starter analog Input. Your simulation should look similar to the image below.
+![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Part%204.jpg?raw=true)
+4. Show the TA your Arduino Blink functions properly.
 
 ## Test Equipment
 * Fluke Multimeter
@@ -42,5 +44,15 @@ All images below were taken by us in the lab setting.
 * TinkerCAD Circuits
 
 ## Test Procedures
+
 ## Test Results
+### Part One
+
+### Part Two
+
+### Part Three
+
+### Part Four
+
+
 ## Discussions
