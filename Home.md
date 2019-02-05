@@ -26,7 +26,7 @@ All images below were taken by us in the lab setting.
 
 ### Part Two 
 1. Using resistors equal to 4.7 kOhm, 220 Ohm, 6.8 kOhm, 2.2 kOhm, 10 kOhm, 470 Ohm, 3.3 kOhm, and 1 kOhm assemble the circuit to the specifications below. Your circuit board should look similar to the image below.
-
+![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Part%202.jpeg?raw=true)
 2. Using PartSim, construct the circuit built above to the exact same specifications. Circuit should look similar to the image below. 
 
 ### Part Three
