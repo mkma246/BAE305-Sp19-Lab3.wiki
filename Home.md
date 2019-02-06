@@ -77,7 +77,7 @@ All images below were taken by us in the lab setting.
 _Approval from TA_
 
 ## Discussion Questions
-1. The image below is the math used to find the currents through each loop
+1. The image below is the math used to find the currents through each loop: I2 = I1 - I3, I4 = I1 + I5, I5 = I6 + I7, I6 = I5 - I7, I7 = I5 - I8
 
 2. The following branches have the same voltages: Branch R2-R3 and R4 both sum to 7.05V (measured), while branch R6 and R7-R8 both sum to 4.6V (measured). 
 
