@@ -64,6 +64,7 @@ All images below were taken by us in the lab setting.
 
 ## Test Results
 ### Part One
+![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Screen%20Shot%202019-02-05%20at%207.44.26%20PM.png?raw=true)
 
 ### Part Two
 
