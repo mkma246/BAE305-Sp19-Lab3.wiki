@@ -74,14 +74,14 @@ All images below were taken by us in the lab setting.
 ### Part Three
 
 ### Part Four
-1. _Approval from TA_
+_Approval from TA_
 
 ## Discussion Questions
 1. The image below is the math used to find the currents through each loop
 
-2. The following branches have the same voltages:
+2. The following branches have the same voltages: Branch R2-R3 and R4 both sum to 7.05V (measured), while branch R6 and R7-R8 both sum to 4.6V (measured). 
 
-3. Some branches have different voltages because
+3. Some branches have different voltages because of the amount of resistance they encounter. For example, the branch including resistors R2 and R3 has the same voltage drop as the branch including resistor R4, while the branch including resistor R6 has the same voltage drop as the branch including resistors R7 and R8. These two sets have different voltage drops because the resistor R5 is placed before the R6 and R7-R8 branches. 
 
 4. When the sensor reads 3.63V, R1 is equal to 
 
