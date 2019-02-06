@@ -5,7 +5,7 @@
 ***
 ## Summary
 The goal of this lab was to better familiarize ourselves with circuit simulation software, circuit construction, and circuit function. This goal was achieved through working through the laboratory exercises, divided into four parts: constructing and simulating a circuit with resistors in series, constructing and simulating a circuit with resistors in parallel, simulating a potentiometer, and through the use of an online program called TinkerCAD Circuits. 
-For parts one and two, both current through the branches of the circuits and voltages across each resistor were read from our built circuit and recorded from our simulations. Our team rotated responsibilities through each part, each of us tasked with either building the circuit, constructing the simulation, or recording data and doing the math required to find the desired readings. For part three, we simulated a circuit utilizing a potentiometer and determined the resistances of each resistor. For part four, we familiarized ourselves with TinkerCAD Circuits by simulating a blinking Arduino.
+For parts one and two, both currents through the branches of the circuits and voltages across each resistor were read from our built circuit and recorded from our simulations. Our team rotated responsibilities through each part, each of us tasked with either building the circuit, constructing the simulation, or recording data and doing the math required to find the desired readings. For part three, we simulated a circuit utilizing a potentiometer and determined the resistance of each resistor. For part four, we familiarized ourselves with TinkerCAD Circuits by simulating a blinking Arduino.
 The outcomes of this lab were varied; parts one and two generating various voltage and current readings (similar in value between the built and simulated circuits), part three generating resistance readings, and part four's only outcome was a working simulation.
 All images below were taken by us in the lab setting. 
 
@@ -18,17 +18,18 @@ All images below were taken by us in the lab setting.
 
 ## Assembly Procedures
 ### Part One
-1. Using resistors equal to 1 kOhm, 2.2 kOhm, and 5 kOhm construct a circuit so all are in series. Use the DC Power Supply to 10V to the circut. Assembly should look similar to the image below.
+1. Using resistors equal to 1 kOhm, 2.2 kOhm, and 5 kOhm construct a circuit so all are in series. Use the DC Power Supply to 10V to the circuit. Assembly should look similar to the image below.
 ![](https://i.imgur.com/lUDiKzO.jpg)
 
-2. Using PartSim, construct the circuit built above to the exact same specifications. Circuit should look similar to the image below. 
+2. Using PartSim, construct the circuit built above to the exact same specifications. The circuit should look similar to the image below. 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part1.PNG?raw=true)
 
 ### Part Two 
 1. Using resistors equal to 4.7 kOhm, 220 Ohm, 6.8 kOhm, 2.2 kOhm, 10 kOhm, 470 Ohm, 3.3 kOhm, and 1 kOhm assemble the circuit to the specifications given. Your power source should be set to 20 V. Your circuit board should look similar to the image below.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Part%202.jpeg?raw=true)
-2. Using PartSim, construct the circuit built above to the exact same specifications. Circuit should look similar to the image below. 
+2. Using PartSim, construct the circuit built above to the exact same specifications. The circuit should look similar to the image below. 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part2.PNG?raw=true)
+
 ### Part Three
 
 ### Part Four
@@ -43,7 +44,7 @@ All images below were taken by us in the lab setting.
 * TinkerCAD Circuits
 
 ## Test Procedures
-**For every step below involving a Fluke DMM you should ensure the Fluke DMM is on the correct settings before taking your measurements. Consult the TA if you're unsure of the correct setting**
+**For every step below involving a Fluke DMM you should ensure the Fluke DMM is on the correct settings before taking your measurements. Consult the TA if you're unsure of the correct setting.**
 
 ### Part One
 1. Turn on the power source.
@@ -68,9 +69,9 @@ All images below were taken by us in the lab setting.
 
 ### Part Two
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Screen%20Shot%202019-02-05%20at%207.44.35%20PM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Screen%20Shot%202019-02-05%20at%207.44.42%20PM.png?raw=true)
 
 ### Part Three
-![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Screen%20Shot%202019-02-05%20at%207.44.42%20PM.png?raw=true)
 
 ### Part Four
 1. _Approval from TA_
