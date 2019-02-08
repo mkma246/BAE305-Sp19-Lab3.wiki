@@ -31,7 +31,7 @@ All images below were taken by us in the lab setting.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part2.PNG?raw=true)
 
 ### Part Three
-![](https://raw.githubusercontent.com/mkma246/BAE305-Sp19-Lab3/master/Screen%20Shot%202019-02-07%20at%208.17.58%20PM.png) 
+
 
 ### Part Four
 1. Login to TinkerCAD Circuit and begin a simulation
@@ -60,7 +60,7 @@ All images below were taken by us in the lab setting.
 4. Run your PartSim simulation to generate a circuit and voltages at each node. To get the voltage across each resistor and the current through each loop, you might have to do some subtraction. Record your results. 
 
 ### Part Three
-![]()
+
 ### Part Four
 1. Show your functioning Arduino Blink to the TA to confirm you've constructed it correctly.
 
@@ -73,9 +73,7 @@ All images below were taken by us in the lab setting.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Screen%20Shot%202019-02-05%20at%207.44.42%20PM.png?raw=true)
 
 ### Part Three
-
-
-
+![](https://raw.githubusercontent.com/mkma246/BAE305-Sp19-Lab3/master/Screen%20Shot%202019-02-07%20at%208.17.58%20PM.png) 
 ### Part Four
 _Approval from TA_
 
