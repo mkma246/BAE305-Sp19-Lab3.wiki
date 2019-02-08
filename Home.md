@@ -84,10 +84,10 @@ _Approval from TA_
 
 3. Some branches have different voltages because of the amount of resistance they encounter. For example, the branch including resistors R2 and R3 has the same voltage drop as the branch including resistor R4, while the branch including resistor R6 has the same voltage drop as the branch including resistors R7 and R8. These two sets have different voltage drops because the resistor R5 is placed before the R6 and R7-R8 branches. 
 
-4. When the sensor reads 3.63V, R1 is equal to 
+4. When the sensor reads 3.63V, R1 is equal to 12.4kOhm.
 
-5. When the sensor reads 0.345V, R2 is equal to 
+5. When the sensor reads 0.345V, R2 is equal to 921Ohm.
 
-6. When the sensor reads 1.09V, R3 is equal to 
+6. When the sensor reads 1.09V, R3 is equal to 2,996Ohm.
 
-7. When the maximum current is 0.4 mA, the sensor . The actual maximum current for this circuit is .
+7. When the maximum current is 0.4 mA, the sensor . The actual maximum current for this circuit is 0.394mA.
