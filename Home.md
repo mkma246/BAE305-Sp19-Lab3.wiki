@@ -59,7 +59,7 @@ All images below were taken by us in the lab setting.
 4. Run your PartSim simulation to generate a circuit and voltages at each node. To get the voltage across each resistor and the current through each loop, you might have to do some subtraction. Record your results. 
 
 ### Part Three
-
+![]()
 ### Part Four
 1. Show your functioning Arduino Blink to the TA to confirm you've constructed it correctly.
 
