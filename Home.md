@@ -1,6 +1,6 @@
 ## Lab 3 - Circuit Analysis
 ***
-### By Julia Parker, Mollye Malone & Nick Henry
+### By Julia Parker, Mollye Malone & Nicholas Henry
 ### January 31, 2019
 ***
 ## Summary
