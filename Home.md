@@ -31,9 +31,13 @@ All images below were taken by us in the lab setting.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part2.PNG?raw=true)
 
 ### Part Three
-1. The following was constructed within Partsim for analysis:
-
-
+The following circuit was constructed in PartSim :
+![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/Screen%20Shot%202019-02-07%20at%209.24.44%20PM.png)
+1. After opening PartSim, the different circuit parts were chosen by first selecting "Generic Parts" on the left side of the screen.
+2. Under generic parts, "Ports" was selected and three GNDs were placed into the program.
+3. Next "Sources" was selected, and two DC voltage sources were moved into the program.
+4. Within the "Passives" tab, two resistors were chosen to be included in the circuit.
+5. After all of the parts were moved into the program, they were placed into their appropriate locations as depicted in the circuit diagram above. 
 
 ### Part Four
 1. Login to TinkerCAD Circuit and begin a simulation
