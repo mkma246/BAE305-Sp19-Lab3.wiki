@@ -60,6 +60,13 @@ All images below were taken by us in the lab setting.
 4. Run your PartSim simulation to generate a circuit and voltages at each node. To get the voltage across each resistor and the current through each loop, you might have to do some subtraction. Record your results. 
 
 ### Part Three
+The circuit was constructed in PartSim as described in the last section, and after this was complete, probes were used in the online program to measure the desired values for each resistor. Furthermore, the program was conducted under Transient Response. 
+
+The voltages for each resistor were calculated by taking the difference of the voltage values on each side of a given resistor, and the currents were found using the probe function on PartSim. 
+
+Lastly, the resistances were calculated using the following equation for a potentiometer: Vout=R2/(R1+R2)*Vin.
+
+
 
 ### Part Four
 1. Show your functioning Arduino Blink to the TA to confirm you've constructed it correctly.
