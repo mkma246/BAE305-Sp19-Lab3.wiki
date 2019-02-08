@@ -31,6 +31,7 @@ All images below were taken by us in the lab setting.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part2.PNG?raw=true)
 
 ### Part Three
+![](https://raw.githubusercontent.com/mkma246/BAE305-Sp19-Lab3/master/Screen%20Shot%202019-02-07%20at%208.17.58%20PM.png) 
 
 ### Part Four
 1. Login to TinkerCAD Circuit and begin a simulation
