@@ -31,6 +31,8 @@ All images below were taken by us in the lab setting.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab3/blob/master/part2.PNG?raw=true)
 
 ### Part Three
+1. The following was constructed within Partsim for analysis:
+
 
 
 ### Part Four
